@@ -1,1 +1,1 @@
-Course Section: BCA AEDP 2026 
+Course Section: BCA Semester 1 
